@@ -1,0 +1,8 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Build output and dependencies, if a build step is added later
+node_modules/
+

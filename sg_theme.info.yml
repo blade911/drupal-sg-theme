@@ -1,0 +1,26 @@
+name: 'SG Theme'
+type: theme
+'base theme': false
+version: 1.0.0
+libraries:
+  - sg_theme/base
+  - sg_theme/messages
+  - core/normalize
+libraries-extend:
+  user/drupal.user:
+    - sg_theme/user
+  core/drupal.dropbutton:
+    - sg_theme/dropbutton
+  core/drupal.dialog:
+    - sg_theme/dialog
+  file/drupal.file:
+    - sg_theme/file
+  core/drupal.item-list:
+    - sg_theme/item-list
+  core/drupal.progress:
+    - sg_theme/progress
+  core/drupal.tablesort:
+    - sg_theme/drupal.tablesort
+description: 'Custom theme for drupal.sheldongeorge.me.'
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.4.14'
