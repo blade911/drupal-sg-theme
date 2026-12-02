@@ -22,10 +22,10 @@ Never upload or edit theme files on the server: they live in the image and are r
 
 ## Layout
 
-- `sg_theme.info.yml` â€“ theme definition, libraries, regions (defaults until overridden)
-- `sg_theme.libraries.yml` â€“ CSS/JS
-- `templates/` â€“ Twig templates (copy from core and edit; turn on Twig debugging under
-  *Configuration â†’ Development settings* to see which template renders what)
+- `sg_theme.info.yml`: theme definition, libraries, regions (defaults until overridden)
+- `sg_theme.libraries.yml`: CSS/JS
+- `templates/`: Twig templates (copy from core and edit; turn on Twig debugging under
+  *Configuration > Development settings* to see which template renders what)
 - `css/`, `images/`, `logo.svg`, `screenshot.png`
 
 ## Useful commands (drupal container)
